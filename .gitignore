@@ -1,0 +1,17 @@
+# 의존성 패키지 (설치하면 자동 생성됨)
+node_modules/
+
+# 환경변수 파일 (API 키 포함 — 절대 올리지 마세요!)
+.env
+
+# 운영체제 자동 생성 파일
+.DS_Store
+Thumbs.db
+
+# 에디터 설정 파일
+.vscode/
+.idea/
+
+# 로그 파일
+*.log
+npm-debug.log*

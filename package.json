@@ -1,0 +1,17 @@
+{
+  "name": "padlet",
+  "version": "1.0.0",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": ["padlet", "mcp", "claude", "education", "ai"],
+  "author": "조혜정",
+  "license": "MIT",
+  "description": "Claude Desktop에서 Padlet을 자동으로 읽고 쓸 수 있는 MCP 서버",
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.29.0",
+    "node-fetch": "^3.3.2"
+  }
+}
